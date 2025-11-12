@@ -41,7 +41,7 @@ futures = "0.3.24"
 url = "2.3.1"
 
 # Wasmtime dependencies
-wasmtime = { version =  "35.0.0", features = ["call-hook"] }
+wasmtime = { version =  "36.0.3", features = ["call-hook"] }
 wasmtime-wasi = "35.0.0"
 wasmtime-wasi-nn = "35.0.0"
 wiggle = "35.0.0"
